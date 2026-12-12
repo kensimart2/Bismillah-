@@ -1,0 +1,6 @@
+{
+  "name": "MoonVeil Studio",
+  "description": "Luau & Lua obfuscator workbench and Discord .obf bot powered by MoonVeil v1.4.5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
